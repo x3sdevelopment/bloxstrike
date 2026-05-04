@@ -22,7 +22,7 @@ local GRENADE_NAMES = {
 }
 
 -- ═══════════════════════════════════════════
---  Inventory state (read-only, no function calls)
+--  Inventory state
 -- ═══════════════════════════════════════════
 
 local _inventoryState = nil
@@ -73,7 +73,7 @@ local function getEquippedGrenadeName()
 end
 
 -- ═══════════════════════════════════════════
---  Grenade Simulator (from game source)
+--  Grenade Simulator
 -- ═══════════════════════════════════════════
 
 local GRAVITY_VEC = Vector3.new(0, -23.833334, 0)
@@ -311,7 +311,7 @@ local function simulateTrajectory(origin, dir, throwType, playerVel, config, par
 end
 
 -- ═══════════════════════════════════════════
---  Visualization (native Beams + Attachments)
+--  Visualization
 -- ═══════════════════════════════════════════
 
 local holder = Instance.new("Part")
